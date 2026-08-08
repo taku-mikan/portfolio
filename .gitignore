@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude code (ローカル固有の設定は共有しない)
+.claude/settings.local.json
+
+# 個人用メモ（公開しない）
+docs/roadmap.md

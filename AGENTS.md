@@ -1,9 +1,41 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# portfolio
 
-# This is NOT the Next.js you know
+## プロジェクト概要
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+自分のポートフォリオサイト。開発経験のケーススタディを掲載していく。
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+## 技術スタック
 
-<!-- END:nextjs-agent-rules -->
+- Next.js (App Router) / TypeScript / Tailwind CSS
+- デプロイ: Vercel
+
+## ディレクトリ構成
+
+- `src/app/` — ページとレイアウト
+- `src/components/` — 再利用可能なUIコンポーネント
+- `src/content/` — ケーススタディのコンテンツ
+- `docs/adr/` — 技術選定の記録
+
+## コーディング規約
+
+- コンポーネントは関数コンポーネント + 名前付きエクスポート
+- 型は明示的に書く。`any` は使わない
+- Tailwind のユーティリティクラスを使う。CSS Modules は使わない
+- ファイル名: コンポーネントは PascalCase、それ以外は kebab-case
+
+## Git 運用
+
+- Conventional Commits（feat / fix / docs / refactor / test / chore / ci）
+- コミットメッセージは日本語
+- main への直接 push は禁止。必ず PR 経由
+- ブランチ名: `feat/xxx` `fix/xxx` 形式
+
+## 作業時のお願い
+
+- 実装の前に、まず方針を説明してください
+- 選択肢が複数ある場合は、トレードオフを添えて提示してください
+- 私が理解できない実装は避け、複雑になる場合は理由を説明してください
+
+## 参考
+
+Next.js 固有の書き方については `AGENTS.md` も参照してください。
